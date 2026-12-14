@@ -1,0 +1,15 @@
+{
+  "name": "bili-video",
+  "version": "0.6.2",
+  "description": "桌面端B站视频简介与评论读取：跨视频检索、时间区间提取、多BV课程合集、分P、转写及画面核对，当前GPT总结。",
+  "skills": "./skills/",
+  "requires_local_executor": true,
+  "interface": {
+    "displayName": "B站视频读取",
+    "shortDescription": "在 Work 中读取 B 站视频简介、内容与评论",
+    "defaultPrompt": [
+      "总结这个 B 站视频："
+    ]
+  },
+  "mcpServers": "./.mcp.json"
+}
